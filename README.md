@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Man Pratap 👋
 
-<!--
-**ManPratap/ManPratap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE student at **Bennett University** (2024–2028). I build AI tools in Python and I'm interested in where software meets product and business.
 
-Here are some ideas to get you started:
+**Open to remote internships from January 2027** — software, AI or product roles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **SecureScan** — finds and masks Aadhaar/PAN data in scanned documents using triple-pass OCR, OpenCV and Streamlit. Team project with Sakshang Singh and Aditya Verma.
+- **Respire-AI** — lung disease detection from chest X-rays with DenseNet-121 and a Streamlit interface.
+- **Library Management System** — desktop app for issuing, returning and searching books (Python, MySQL, Tkinter).
+
+## Tools
+Python · C++ · SQL · React · JavaScript · Tailwind · Flask · Pandas · scikit-learn · MySQL · Firebase · Git
+
+## Reach me
+[LinkedIn](https://www.linkedin.com/in/man-pratap-singh-288146378/)
