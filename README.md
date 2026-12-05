@@ -6,7 +6,7 @@ B.Tech CSE student at **Bennett University** (2024–2028). I build AI tools in 
 
 ## Projects
 - **SecureScan** — finds and masks Aadhaar/PAN data in scanned documents using triple-pass OCR, OpenCV and Streamlit. Team project with Sakshang Singh and Aditya Verma.
-- **Respire-AI** — lung disease detection from chest X-rays with DenseNet-121 and a Streamlit interface.
+- **[Respire-AI](https://github.com/ManPratap/respire-ai)** — lung disease detection from chest X-rays with DenseNet-121 and a Streamlit interface.
 - **Library Management System** — desktop app for issuing, returning and searching books (Python, MySQL, Tkinter).
 
 ## Tools
