@@ -5,7 +5,7 @@ B.Tech CSE student at **Bennett University** (2024–2028). I build AI tools in 
 **Open to remote internships from January 2027** — software, AI or product roles.
 
 ## Projects
-- **SecureScan** — finds and masks Aadhaar/PAN data in scanned documents using triple-pass OCR, OpenCV and Streamlit. Team project with Sakshang Singh and Aditya Verma.
+- **[SecureScan](https://github.com/ManPratap/SecureScan)** — finds and masks Aadhaar/PAN data in scanned documents using triple-pass OCR, OpenCV and Streamlit. Team project with Sakshang Singh, Aditya Verma and Vansh Kumar.
 - **[Respire-AI](https://github.com/ManPratap/respire-ai)** — lung disease detection from chest X-rays with DenseNet-121 and a Streamlit interface.
 - **Library Management System** — desktop app for issuing, returning and searching books (Python, MySQL, Tkinter).
 
