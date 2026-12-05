@@ -14,4 +14,4 @@ B.Tech CSE student at **Bennett University** (2024–2028). I build AI tools in 
 Python · C++ · SQL · React · JavaScript · Tailwind · Flask · Pandas · scikit-learn · MySQL · Firebase · Git
 
 ## Reach me
-[LinkedIn](https://www.linkedin.com/in/man-pratap-singh-288146378/)
+[LinkedIn](https://www.linkedin.com/in/manpratap-shekhawat/)
